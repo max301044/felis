@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Felis Digital Library</title>
+    <meta name="description" content="Explore e-books, e-journals, e-magazines and digital resources at Felis Digital Library.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#home" class="brand">
+                <!-- YOUR LOGO: assets/images/felis-logo.png -->
+                <img src="assets/images/felis-logo.png"
+                     alt="Felis Digital Library Logo"
+                     class="logo"
+                     onerror="this.style.display='none'">
+
+                <span class="brand-text">
+                    <strong>FELIS</strong>
+                    <small>DIGITAL LIBRARY</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">HOME</a>
+                <a href="#about">ABOUT US</a>
+                <a href="#services">SERVICES</a>
+                <a href="#resources">COLLECTIONS</a>
+                <a href="#related">RELATED AGENCIES</a>
+                <a href="#contact">CONTACT US</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+    <main>
+
+    <section class="hero" id="home">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+                <p class="eyebrow">WELCOME TO FELIS DIGITAL LIBRARY</p>
+
+                <h1>
+                    Where Knowledge
+                    <span>Finds Its Way.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover a world of knowledge through our digital
+                    collections. Explore e-books, e-journals, e-magazines
+                    and research resources, all in one place.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#resources" class="btn btn-primary">
+                        EXPLORE COLLECTIONS
+                    </a>
+
+                    <a href="#about" class="btn btn-outline">
+                        LEARN MORE
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>✦</span>
+                    Discover. Learn. Explore.
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <!-- OPTIONAL HERO IMAGE -->
+                <img src="assets/images/hero-image.png"
+                     alt="Illustration representing Felis Digital Library"
+                     class="hero-image"
+                     onerror="this.style.display='none'">
+
+                <div class="hero-decoration">
+                    <span class="cat-symbol">🐈</span>
+                    <p>A little curiosity<br>opens a world of knowledge.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= ABOUT US ================= -->
+    <section class="about section-padding" id="about">
+        <div class="container about-grid">
+
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW US</p>
+                <h2>A Library Beyond <span>Boundaries.</span></h2>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    Felis Digital Library is a digital learning platform
+                    designed to make information and knowledge more
+                    accessible to everyone. Inspired by curiosity and
+                    the spirit of discovery, Felis brings together
+                    different types of digital resources in one convenient
+                    space.
+                </p>
+
+                <p>
+                    Whether you are a student, researcher or lifelong
+                    learner, our platform encourages you to explore,
+                    discover new information and enjoy learning.
+                </p>
+
+                <a href="#services" class="text-link">
+                    DISCOVER OUR SERVICES →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= COLLECTIONS ================= -->
+    <section class="collections section-padding" id="resources">
+        <div class="container">
+
+            <div class="section-title">
+                <p class="eyebrow">EXPLORE OUR RESOURCES</p>
+                <h2>Our Digital Collections</h2>
+                <p>
+                    Find useful reading and research materials
+                    for your learning journey.
+                </p>
+            </div>
+
+            <div class="collection-grid">
+
+                <article class="collection-card">
+                    <div class="collection-icon">📚</div>
+                    <p class="card-number">01 / COLLECTION</p>
+                    <h3>E-Books</h3>
+                    <p>
+                        Explore a selection of electronic books
+                        covering different subjects and interests.
+                    </p>
+                    <a href="ebooks.html" class="card-link">
+                        EXPLORE E-BOOKS →
+                    </a>
+                </article>
+
+                <article class="collection-card featured-card">
+                    <div class="collection-icon">📖</div>
+                    <p class="card-number">02 / COLLECTION</p>
+                    <h3>E-Journals</h3>
+                    <p>
+                        Discover academic articles and scholarly
+                        publications to support your research.
+                    </p>
+                    <a href="ejournals.html" class="card-link">
+                        EXPLORE E-JOURNALS →
+                    </a>
+                </article>
+
+                <article class="collection-card">
+                    <div class="collection-icon">📰</div>
+                    <p class="card-number">03 / COLLECTION</p>
+                    <h3>E-Magazines</h3>
+                    <p>
+                        Browse digital magazines featuring
+                        informative and engaging content.
+                    </p>
+                    <a href="emagazines.html" class="card-link">
+                        EXPLORE E-MAGAZINES →
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= SERVICES ================= -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+
+            <div class="section-title">
+                <p class="eyebrow">WHAT WE OFFER</p>
+                <h2>Library Services</h2>
+                <p>
+                    Access our library systems and discover
+                    more information resources.
+                </p>
+            </div>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <div class="service-icon">🔎</div>
+                    <h3>Online Catalogue</h3>
+                    <p>
+                        Search and explore bibliographic records
+                        through our online library catalogue.
+                    </p>
+                    <!-- CUSTOMIZE: Replace # with your Koha URL -->
+                    <a href="#" target="_blank" rel="noopener">
+                        ACCESS CATALOGUE →
+                    </a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🏛️</div>
+                    <h3>Institutional Repository</h3>
+                    <p>
+                        Discover academic works, research outputs
+                        and other institutional materials.
+                    </p>
+                    <!-- CUSTOMIZE: Replace # with your SWADAH URL -->
+                    <a href="#" target="_blank" rel="noopener">
+                        VISIT REPOSITORY →
+                    </a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3>Open Resources</h3>
+                    <p>
+                        Find useful open-access materials
+                        and external learning resources.
+                    </p>
+                    <a href="#related">
+                        DISCOVER RESOURCES →
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= RELATED AGENCIES ================= -->
+    <section class="related section-padding" id="related">
+        <div class="container related-content">
+
+            <div>
+                <p class="eyebrow">EXPLORE MORE</p>
+                <h2>Knowledge Has No Limits.</h2>
+                <p>
+                    Continue your learning journey with these
+                    external digital libraries and information
+                    platforms.
+                </p>
+            </div>
+
+            <div class="related-links">
+                <!-- CUSTOMIZE: Add your preferred external links -->
+                <a href="https://www.loc.gov/"
+                   target="_blank" rel="noopener">Library of Congress ↗</a>
+
+                <a href="https://www.doabooks.org/"
+                   target="_blank" rel="noopener">Directory of Open Access Books ↗</a>
+
+                <a href="https://www.doaj.org/"
+                   target="_blank" rel="noopener">Directory of Open Access Journals ↗</a>
+
+                <a href="https://www.europeana.eu/"
+                   target="_blank" rel="noopener">Europeana ↗</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact section-padding" id="contact">
+        <div class="container contact-box">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>We Would Love to Hear From You.</h2>
+            <p>
+                Have a question or suggestion? Get in touch
+                with the Felis Digital Library team.
+            </p>
+
+            <!-- CUSTOMIZE: Replace with your project email -->
+            <a href="mailto:your-email@example.com"
+               class="btn btn-primary">
+                CONTACT US
+            </a>
+
+        </div>
+    </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <h3>FELIS</h3>
+                <p>Where Knowledge Finds Its Way.</p>
+            </div>
+
+            <p class="copyright">
+                © 2026 Felis Digital Library.
+                Created for educational purposes.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- ================= FLOATING LIBRARY ASSISTANT ================= -->
+    <button class="chat-button" id="chatButton"
+            aria-label="Open library assistant">
+        ✦
+    </button>
+
+    <div class="chat-window" id="chatWindow" hidden>
+        <div class="chat-header">
+            <div>
+                <strong>Felis Assistant</strong>
+                <small>Your library guide</small>
+            </div>
+            <button id="closeChat" aria-label="Close assistant">×</button>
+        </div>
+
+        <div class="chat-body" id="chatBody">
+            <div class="bot-message">
+                Hello! Welcome to Felis Digital Library.
+                How can I help you explore our resources?
+            </div>
+
+            <p class="quick-question-title">QUICK QUESTIONS</p>
+
+            <button class="quick-question"
+                    data-question="What digital collections are available?">
+                What collections are available?
+            </button>
+
+            <button class="quick-question"
+                    data-question="How can I access the online catalogue?">
+                How do I access the catalogue?
+            </button>
+
+            <button class="quick-question"
+                    data-question="How can I contact the library?">
+                How can I contact the library?
+            </button>
+        </div>
+
+        <form class="chat-input-area" id="chatForm">
+            <input type="text" id="chatInput"
+                   placeholder="Type your question..."
+                   aria-label="Type your question">
+            <button type="submit" aria-label="Send message">➤</button>
+        </form>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
